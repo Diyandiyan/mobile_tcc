@@ -1,0 +1,33 @@
+name: marketplace_mobile
+description: "A new Flutter project for Marketplace Jasa Servis Panggilan."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP Client & Storage
+  dio: ^5.4.0
+  shared_preferences: ^2.2.2
+
+  # Firebase Core & Auth
+  firebase_core: ^4.9.0
+  firebase_auth: ^6.5.1
+
+  # Firebase Realtime Services (Tracking & Chat)
+  cloud_firestore: ^6.4.1
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
